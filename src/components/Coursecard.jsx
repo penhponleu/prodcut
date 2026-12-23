@@ -1,3 +1,4 @@
+import CourseCard from "./components/Coursecard";
 function Coursecard({ title, desc, price, images }) {
   return (
     <div>
