@@ -1,4 +1,4 @@
-import CourseCard from "./components/CourseCard";
+import CourseCard from "./components/Coursecard";
 import Header from "./components/Header";
 import ProductCard from "./components/ProductCard";
 import data from "./data/course";
